@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keshav Chavhan | Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#141f34;--muted:#aeb9d0;--accent:#5eead4}*{box-sizing:border-box}
+html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#eef2ff;font:16px/1.6 Arial,sans-serif}
+.wrap{width:min(1050px,calc(100% - 36px));margin:auto}header{position:sticky;top:0;background:#0b1020ee;border-bottom:1px solid #263550}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:26px;font-weight:bold;color:var(--accent)}
+nav a,.links a{color:inherit;text-decoration:none;margin-left:18px}nav a:hover,.links a:hover{color:var(--accent)}
+section{padding:72px 0}.hero{min-height:520px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px}
+.tag{color:var(--accent);font-size:12px;letter-spacing:2px;font-weight:bold}h1{font-size:clamp(42px,7vw,68px);line-height:1.08;margin:15px 0}h1 span,h2 span{color:var(--accent)}
+h2{font-size:42px;margin:8px 0 28px}.intro,.muted{color:var(--muted)}.btn{display:inline-block;padding:11px 17px;margin:18px 10px 0 0;border-radius:7px;text-decoration:none;font-weight:bold;background:var(--accent);color:#07131c}
+.btn.alt{background:transparent;border:1px solid #43516d;color:#eef2ff}.visual{background:linear-gradient(140deg,#1b2c45,#10182b);border:1px solid #34415d;border-radius:16px;padding:28px;font:15px/2 monospace;box-shadow:0 20px 65px #0007}
+.visual b{color:#c4b5fd}.visual em{color:var(--accent);font-style:normal}.visual strong{color:#fbbf24}
+.soft{background:#10182b;border-block:1px solid #1d2940}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{padding:20px;background:var(--panel);border:1px solid #263550;border-radius:10px}.card h3{margin:0 0 5px}.card p{margin:0;color:var(--muted);font-size:14px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}.about strong{font-size:24px}.timeline{border-left:1px solid #43516d;padding-left:24px}.item{margin-bottom:28px}.date{color:var(--accent);font-size:12px;font-weight:bold}
+.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.cert{padding:16px;background:var(--panel);border:1px solid #263550;border-radius:9px}.cert p{margin:4px 0;color:var(--muted);font-size:13px}
+.contact{background:radial-gradient(ellipse at 80% 10%,#123c40,var(--bg) 55%)}footer{padding:20px 0;border-top:1px solid #263550;color:var(--muted);font-size:13px}
+@media(max-width:700px){nav .links{display:none}.hero,.about{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.certs{grid-template-columns:1fr}.hero{padding-top:50px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}h2{font-size:34px}}
+</style></head>
+<body>
+<header><nav class="wrap"><span class="logo">KC.</span><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<section class="hero wrap" id="home"><div><div class="tag">COMPUTER SCIENCE STUDENT</div><h1>Hello, I'm<br><span>Keshav Chavhan.</span></h1><p class="intro">I’m a Computer Science student building my foundation in programming, technology and information security. I enjoy learning new tools and turning ideas into practical work.</p><a class="btn" href="#contact">Contact me ↗</a><a class="btn alt" href="#about">Explore portfolio</a><p class="muted">Maharashtra, India · Open to learning opportunities</p></div><div class="visual"><span style="color:#8290aa">// keep learning</span><br><b>class</b> <em>Developer</em> {<br>&nbsp;&nbsp;curiosity = <strong>true</strong>;<br>&nbsp;&nbsp;skills.<strong>grow</strong>();<br>}<hr style="border-color:#34415d">➜ building_my_future</div></section>
+<section class="wrap" id="about"><div class="tag">01 / INTRODUCTION</div><h2>About <span>me</span></h2><div class="about"><strong>A curious learner with an interest in technology and practical problem-solving.</strong><div class="muted"><p>I am pursuing Computer Science at Savitribai Phule Pune University. My learning includes programming, computer applications, web technologies and information security. I’m working to strengthen my technical skills through coursework, certifications and hands-on practice.</p><p><b>Education:</b> Computer Science · SPPU, Pune</p><p><b>Location:</b> Maharashtra, India</p></div></div></section>
+<section class="soft" id="skills"><div class="wrap"><div class="tag">02 / WHAT I WORK WITH</div><h2>My <span>skills</span></h2><div class="grid">
+<div class="card"><h3>Programming</h3><p>Python · Java · C++</p></div><div class="card"><h3>Web Technologies</h3><p>HTML · CSS · JavaScript</p></div><div class="card"><h3>Data & Databases</h3><p>SQL · Data Science fundamentals</p></div><div class="card"><h3>Computer Applications</h3><p>MS Word · PowerPoint · Excel</p></div><div class="card"><h3>Information Security</h3><p>Information Security · Cryptography and Network Security fundamentals</p></div><div class="card"><h3>Currently Growing</h3><p>Cybersecurity · Software development · App development</p></div>
+</div></div></section>
+<section class="wrap" id="education"><div class="tag">03 / ACADEMIC BACKGROUND</div><h2>Education</h2><div class="timeline"><div class="item"><div class="date">PURSUING</div><h3>Computer Science</h3><p class="muted">Savitribai Phule Pune University (SPPU)</p></div><div class="item"><div class="date">FEBRUARY 2024</div><h3>Higher Secondary Certificate (HSC)</h3><p class="muted">Pune University · 45%</p></div></div></section>
+<section class="soft" id="certifications"><div class="wrap"><div class="tag">04 / CONTINUOUS LEARNING</div><h2>Courses & <span>certifications</span></h2><div class="certs">
+<div class="cert"><b>Solar Energy Certificate</b><p>National Institute of Solar Energy (NISE), 2025 — photovoltaic systems, solar panel installation and energy efficiency.</p></div>
+<div class="cert"><b>Building with Artificial Intelligence</b><p>Certificate ID: 8804759631K</p></div><div class="cert"><b>C++ Programming</b><p>Certificate ID: 0286132523KC</p></div><div class="cert"><b>Introduction to Python</b><p>Certificate ID: 7167355798KC</p></div><div class="cert"><b>Information Security</b><p>Certificate ID: 6811367943KC</p></div><div class="cert"><b>Operating Systems</b><p>Certificate ID: 9758570820KC</p></div><div class="cert"><b>Software Engineering</b><p>Certificate ID: 3877519132KC</p></div><div class="cert"><b>Introduction to Statistics</b><p>Certificate ID: 1092723100KC</p></div><div class="cert"><b>Cryptography and Network Security</b><p>Certificate ID: 5269411089KC</p></div><div class="cert"><b>HTML, CSS & JavaScript</b><p>Introductory courses</p></div>
+</div></div></section>
+<section class="wrap"><div class="tag">05 / PRACTICAL EXPOSURE</div><h2>Experience</h2><div class="card"><h3>Shirdi Mahanagar Palika Online Survey</h3><p>Listed as practical work experience in my resume. Add more details about your role and responsibilities here.</p></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="tag">06 / LET'S CONNECT</div><h2>Have an opportunity<br>or idea? <span>Let's talk.</span></h2><p class="intro">I’m interested in learning, collaboration and entry-level opportunities where I can grow my skills.</p><p><a href="mailto:keshavchavan47@gmail.com">keshavchavan47@gmail.com</a></p><p><a href="tel:+919021256703">+91 90212 56703</a></p></div></section>
+</main><footer><div class="wrap">© <span id="year"></span> Keshav Chavhan · Designed with curiosity & code.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
